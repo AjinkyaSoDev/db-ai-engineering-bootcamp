@@ -1,0 +1,5 @@
+azure-identity>=1.19
+azure-cosmos>=4.16.3
+aiohttp>=3.10
+psycopg[binary]>=3.2
+pyodbc>=5.2

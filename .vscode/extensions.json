@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "GitHub.copilot-chat",
+    "ms-mssql.mssql",
+    "ms-ossdata.vscode-pgsql",
+    "ms-azuretools.vscode-cosmosdb",
+    "ms-azuretools.vscode-azureresourcegroups",
+    "ms-python.python"
+  ]
+}

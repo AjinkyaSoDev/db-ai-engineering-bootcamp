@@ -1,0 +1,17 @@
+# Lab environment (written by scripts/deploy.ps1) and local run state
+.env.lab
+.env*
+.lab/
+
+# Participant credentials must never be committed
+*participants*.csv
+*credentials*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Office temp files
+~$*
+*.tmp

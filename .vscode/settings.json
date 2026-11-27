@@ -1,0 +1,8 @@
+{
+  // Show logical reads in the MSSQL Messages tab for every query.
+  "mssql.query.statisticsIO": true,
+  "mssql.query.statisticsTime": true,
+  // Copilot may read from PostgreSQL but never write.
+  "pgsql.copilot.accessMode": "ro",
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv"
+}
